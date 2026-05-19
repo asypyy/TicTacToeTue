@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=TicTacToeComputer
+comment1.params=
+comment1.target=TicTacToeComputer()
+comment10.params=
+comment10.target=void\ goToMainMenu()
+comment11.params=args
+comment11.target=void\ main(java.lang.String[])
+comment2.params=
+comment2.target=void\ initializeBoard()
+comment3.params=
+comment3.target=void\ chooseFirstPlayer()
+comment4.params=
+comment4.target=void\ createGUI()
+comment5.params=player
+comment5.target=boolean\ checkWinner(char)
+comment6.params=
+comment6.target=boolean\ isBoardFull()
+comment7.params=
+comment7.target=void\ computerMove()
+comment8.params=message
+comment8.target=void\ endGame(java.lang.String)
+comment9.params=
+comment9.target=void\ startNewGame()
+numComments=12

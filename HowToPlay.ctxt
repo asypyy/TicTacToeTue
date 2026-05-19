@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=HowToPlay
+comment1.params=folderPath
+comment1.target=HowToPlay(java.lang.String)
+comment2.params=folderPath
+comment2.target=void\ loadImages(java.lang.String)
+comment3.params=
+comment3.target=void\ createGUI()
+comment4.params=
+comment4.target=void\ showPreviousImage()
+comment5.params=
+comment5.target=void\ showNextImage()
+comment6.params=
+comment6.target=void\ updateImage()
+comment7.params=
+comment7.target=void\ goToMainMenu()
+comment8.params=args
+comment8.target=void\ main(java.lang.String[])
+numComments=9
